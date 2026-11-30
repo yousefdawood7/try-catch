@@ -1,5 +1,5 @@
 {
-  "name": "try-catch",
+  "name": "@yd7/try-catch",
   "version": "1.0.0",
   "description": "A lightweight TypeScript utility for handling synchronous and asynchronous operations using the Result pattern, without relying on try/catch blocks.",
   "main": "./dist/index.cjs",
@@ -44,5 +44,8 @@
   "sideEffects": false,
   "files": [
     "dist"
-  ]
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
 }
