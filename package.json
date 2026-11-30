@@ -1,0 +1,16 @@
+{
+  "name": "@yd7/try-catch",
+  "version": "1.0.0",
+  "description": "A lightweight TypeScript utility for handling synchronous and asynchronous operations using the Result pattern, without relying on try/catch blocks.",
+  "main": "index.js",
+  "author": "Yousef Dawood <yousefdawood31@gmail.com>",
+  "license": "MIT",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.5.2",
+      "onFail": "download"
+    }
+  },
+  "type": "module"
+}
