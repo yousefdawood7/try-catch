@@ -34,6 +34,13 @@
     "tsdown": "^0.23.7",
     "typescript": "^7.0.2"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yousefdawood7/try-catch.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
   "sideEffects": false,
   "files": [
     "dist"
