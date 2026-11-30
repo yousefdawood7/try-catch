@@ -5,6 +5,11 @@
   "main": "index.js",
   "author": "Yousef Dawood <yousefdawood31@gmail.com>",
   "license": "MIT",
+  "scripts": {
+    "build": "tsdown",
+    "typecheck": "tsc --noEmit",
+    "prepack": "pnpm typecheck && pnpm build"
+  },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
@@ -12,5 +17,9 @@
       "onFail": "download"
     }
   },
-  "type": "module"
+  "type": "module",
+  "devDependencies": {
+    "tsdown": "^0.23.7",
+    "typescript": "^7.0.2"
+  }
 }
